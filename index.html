@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ayisha Muhammed — GWY Fellowship</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="title-screen" id="titleScreen">
+  <div class="scanlines"></div>
+  <div class="title-content">
+    <div class="title-eyebrow">MY TECH JOURNEY</div>
+    <h1 class="title-heading">AYISHA.EXE</h1>
+    <p class="title-sub">Walk around the station. Reach a console to read the log.</p>
+    <img class="title-character" id="titleCharacter" alt="Ayisha">
+    <button class="title-cta" id="startBtn">PRESS START</button>
+    <div class="title-controls">ARROW KEYS / WASD TO MOVE &nbsp;&middot;&nbsp; SPACE TO INTERACT</div>
+  </div>
+</div>
+
+<div class="console" id="console">
+  <div class="console-topbar">
+    <span class="console-title">AYISHA.EXE</span>
+    <span class="console-log" id="logCounter">LOG 0/5</span>
+  </div>
+
+  <div class="screen" id="screen" tabindex="0">
+    <div class="room" id="room">
+      <div class="hotspot-layer" id="hotspotLayer"></div>
+      <img class="player" id="player" alt="Ayisha">
+    </div>
+    <div class="scanlines"></div>
+    <div class="vignette"></div>
+
+    <div class="prompt" id="prompt">PRESS SPACE</div>
+
+    <div class="dialogue-wrap" id="dialogueWrap">
+      <div class="dialogue-box" id="dialogueBox">
+        <div class="eyebrow" id="dialogueLabel">LOG ENTRY</div>
+        <div class="dialogue-text" id="dialogueText"></div>
+        <div class="advance" id="advance">&gt;&gt;</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="console-bottombar">
+    <div class="dpad">
+      <div class="dpad-btn up">&#9650;</div>
+      <div class="dpad-btn left">&#9664;</div>
+      <div class="dpad-btn down">&#9660;</div>
+      <div class="dpad-btn right">&#9654;</div>
+    </div>
+    <div class="ab-buttons">
+      <div class="ab-btn">A</div>
+      <div class="ab-btn">B</div>
+    </div>
+  </div>
+</div>
+
+<script src="scenes-data.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
