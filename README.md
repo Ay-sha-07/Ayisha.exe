@@ -1,4 +1,4 @@
-# Ayisha.exe
+# 👾 Ayisha.exe
 
 An explorable, pixel-art interactive story. Walk around a sci-fi space station, interface with terminal consoles, and uncover the logs of my actual journey. 
 
@@ -6,7 +6,7 @@ This project is a lightweight, zero-dependency web app designed to look and feel
 
 ---
 
-## Controls
+## 🕹️ Controls
 
 | Action | Desktop Controls | Mobile / Touch Controls |
 | :--- | :--- | :--- |
@@ -15,7 +15,7 @@ This project is a lightweight, zero-dependency web app designed to look and feel
 
 ---
 
-## Features
+## ✨ Features
 
 * **Authentic 4-Directional Movement:** Features full 2-frame running animations for every direction (no cheap mirrored sprites here).
 * **6 Interactive Hotspots:** Explore the station and approach consoles or furniture. Press the action key to interface and read the logs.
@@ -24,7 +24,7 @@ This project is a lightweight, zero-dependency web app designed to look and feel
 
 ---
 
-## Tech Stack & Architecture
+## 🛠️ Tech Stack & Architecture
 
 This project is built purely on the web's foundational layers—**no frameworks, no bundlers, no build steps, and no external dependencies.** It runs entirely client-side out of a single folder.
 
