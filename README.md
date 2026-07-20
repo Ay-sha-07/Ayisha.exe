@@ -2,6 +2,8 @@
 
 An explorable, pixel-art interactive story. Walk around a sci-fi space station, interface with terminal consoles, and uncover the logs of my actual journey. 
 
+<img width="432" height="368" alt="ezgif com-video-to-gif-converter" src="https://github.com/user-attachments/assets/8f8937d1-1000-441c-a0bb-b56790c67974" />
+
 This project is a lightweight, zero-dependency web app designed to look and feel like an old-school retro terminal console.
 
 ---
